@@ -1,0 +1,50 @@
+In this practice 6, i am learning access modifier
+
+1) Public
+2) Protected
+3) Default  (no modifier)
+4) Private
+
+
+
+Modifier            Same Class          Same Package            Subclass (other pkg)            Other Classes
+
+public                  ✅                   ✅                        ✅                           ✅
+
+protected               ✅                   ✅                        ✅                           ❌
+
+default                 ✅                   ✅                        ❌                           ❌
+
+private                 ✅                   ❌                        ❌                           ❌
+
+
+
+
+----------------------------------------------------------------------------------------------------------
+
+1. public
+
+public String name;
+
+
+
+
+2. protected
+
+protected void showData() {}
+
+
+
+
+3. default (package-private)
+
+String name;  // default access
+
+
+
+
+4. private
+
+private int secretCode;
+
+---------------------------------------------------------------------------------------------------------

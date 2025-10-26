@@ -1,0 +1,10 @@
+In this practice 4, i am learning Hierarchical Inheritance.
+
+In hierarchical inheritance, one base (parent) class is inherited by multiple child classes.
+
+Animal class -> Dog class
+Animal class -> Cat class
+
+        Animal (superclass)
+          /      \
+     Dog         Cat

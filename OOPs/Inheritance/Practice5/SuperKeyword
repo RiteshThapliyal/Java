@@ -1,0 +1,66 @@
+In this practice 5, i am learning super keyword in depth
+
+The super keyword is used to refer to the immediate parent class.
+You can use it in three main ways:
+	1.	Access Parent Class Constructor
+	2.	Call Parent Class Method
+	3.	Access Parent Class Data Member (if hidden)
+
+
+-------------------------------------------------------
+
+1. Calling Parent Constructor
+
+When a subclass is created, its constructor often calls the parent class constructor using super(...)
+to initialize inherited properties.
+
+
+class Parent {
+    Parent(String msg) {
+        System.out.println("Parent says: " + msg);
+    }
+}
+
+class Child extends Parent {
+    Child() {
+        super("Hello from Child");
+        System.out.println("Child constructor called.");
+    }
+}
+
+
+----------------------------------------------------------
+
+2. Accessing Parent Method
+
+class Parent {
+    void greet() {
+        System.out.println("Hello from Parent");
+    }
+}
+
+class Child extends Parent {
+    void greet() {
+        super.greet(); // calls parent’s greet()
+        System.out.println("Hello from Child");
+    }
+}
+
+----------------------------------------------------------
+
+3. Accessing Parent Variable
+
+class Parent {
+    String role = "Parent";
+}
+
+class Child extends Parent {
+    String role = "Child";
+
+    void printRoles() {
+        System.out.println("Child role: " + role);
+        System.out.println("Parent role: " + super.role);
+    }
+}
+
+----------------------------------------------------------

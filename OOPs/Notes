@@ -1,0 +1,155 @@
+OOPs Notes
+
+What is OOPs ?
+
+OOPs (Object-Oriented Programming System) is one of the
+most popular programming paradigms (way of doing programming).
+
+In OOPs, programming revolves around objects or entities.
+
+Object-oriented programming provides a way to build software using real-world objects.
+
+
+Popular Programming Approaches
+
+    1) Procedural Oriented Programming
+    2) Object Oriented Programming
+    3) Aspect Oriented Programming
+
+
+Advantages of Object Oriented Programming
+
+1) Better representation of real world scenario
+2) For Enhancing Security
+3) Easy Code Modification
+4) Better Software Maintenance
+5) Code Reusability
+
+
+Key Concepts  of Object Oriented Programming
+
+Class
+Object
+Encapsulation  (Data security)
+Inheritance  (code reusability)
+Polymorphism  (simplicity)
+Abstraction  (hides complexity)
+
+
+-------------------------------------------------
+
+What is Object ?
+
+In programming any real world entity is an Object.
+Object is instance of Class.
+(An instance is a specific object created from a class.)
+
+ex : chair, table, sun etc.
+
+Every Object has two main components
+
+    1) Attribute
+    2) Method
+
+ex : Object : Dog
+
+            Attributes
+                Color
+                Name
+                Age
+                Weight
+
+
+            Method
+                eat()
+                walk()
+                sleep()
+                run()
+
+
+How to create an Object ?
+
+For creating object in Java, we write Attribute and Method in Single Group.
+
+This Group is Known as Class.
+
+(Data Type of Object is its Class)
+
+----------------------------------------------------
+
+What is Class ?
+
+Class is the blueprint for creating objects.
+
+It contains :
+        Attributes
+        Methods
+
+(Class -> Logical)
+(Object -> Physical)
+
+
+Example : Human is Class.
+
+          Mohit, Rohit, Ritesh -> Object of class Human.
+
+-----------------------------------------------------
+
+Steps for creating an object for a class
+
+{
+        <class name> <reference name>;
+        new <class name>();   ------>>>>>>>(new keyword is used to create Object)
+
+        Objects always store in Heap Memory
+        Reference store in Stack Memory
+
+
+}
+
+-----------------------------------------------------
+
+ENCAPSULATION
+
+Encapsulation is an OOPs concept,  which bundles instance variables (data) and methods (behaviours)
+inside a class, while restricting direct access to variables.
+
+It is a good practice (but not a hard rule) to keep instance variables 'private' so that
+they can not be accessed or modified directly.
+
+Public methods (Getter and Setter) helps objects to access or modify the variable.
+
+                           OR
+
+Public methods (Getter and Setter) allow controlled access to those variables.
+
+
+ADVANTAGE OF ENCAPSULATION
+
+1) Security
+2) Data Integrity : Ensures proper validation before data modification.
+3) Code Maintainability : If variable names or logic change inside the class, the external code remains unaffected.
+
+
+-----------------------------------------------------
+
+Constructor
+
+It is the special method of the class in object oriented programming that initialized at the time of
+a newly created object of that class.
+
+
+1) Have the same name as that of the class.
+2) Don't have any return type.
+3) Automatically called as soon as object is created.
+
+
+
+
+
+
+
+
+
+
+

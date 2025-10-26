@@ -1,0 +1,34 @@
+In this practice 7, i am learning the use of final keyword
+
+The final keyword in Java has three main uses:
+
+✅ 1. final Variable
+
+    Once assigned, it cannot be changed.
+
+    final int MAX_USERS = 100;
+    MAX_USERS = 200; // ❌ Error
+
+
+✅ 2. final Method
+
+    It cannot be overridden by subclasses.
+
+    class Parent {
+        final void show() {
+            System.out.println("Final method in parent");
+        }
+    }
+
+    class Child extends Parent {
+        // void show() { } ❌ Error – Cannot override final method
+    }
+
+
+✅ 3. final Class
+
+    A final class cannot be inherited (no subclass allowed).
+
+    final class Animal { }
+
+    class Dog extends Animal { } // ❌ Error
